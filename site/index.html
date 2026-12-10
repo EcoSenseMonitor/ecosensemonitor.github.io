@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b19">
+  <meta name="description" content="EcoSenseMonitor integra estações ambientais modulares, sensores, telemetria e análise de séries históricas para ampliar o monitoramento atmosférico em escala local.">
+  <meta name="keywords" content="EcoSenseMonitor, monitoramento ambiental, monitoramento atmosférico, ESP32, sensores ambientais, estações ambientais, séries históricas, dados georreferenciados">
+  <meta name="author" content="EcoSenseMonitor">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ecosensemonitor.github.io/site/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="EcoSenseMonitor">
+  <meta property="og:title" content="EcoSenseMonitor — Ciência ambiental em escala local">
+  <meta property="og:description" content="Tecnologia modular para observar, organizar e interpretar dados ambientais.">
+  <meta property="og:url" content="https://ecosensemonitor.github.io/site/">
+  <meta property="og:image" content="https://ecosensemonitor.github.io/assets/dashboard-conceito.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>EcoSenseMonitor — Ciência ambiental em escala local</title>
+  <link rel="icon" href="../assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"EcoSenseMonitor",
+    "url":"https://ecosensemonitor.github.io/site/",
+    "inLanguage":"pt-BR",
+    "description":"Plataforma de monitoramento atmosférico com estações ambientais modulares, telemetria e análise de dados."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#inicio" aria-label="EcoSenseMonitor — início">
+        <img src="../assets/logo.png" alt="" width="42" height="42">
+        <span>EcoSense<span class="brand-accent">Monitor</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#proposta">Proposta</a>
+        <a href="#plataforma">Plataforma</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#indicadores">Indicadores</a>
+        <a class="nav-cta" href="../app/">Acessar plataforma <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> TECNOLOGIA · AMBIENTE · DADOS</div>
+          <h1>O ambiente muda.<br><span class="text-gradient">Os dados revelam.</span></h1>
+          <p class="hero-lead">Monitoramento atmosférico em escala local, conectando estações ambientais, aquisição de dados e ferramentas para explorar informações com contexto geográfico e temporal.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="../app/">Explorar a plataforma <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#proposta">Conhecer o projeto <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-mark">01 /</span>
+            <span>Observação ambiental apoiada por tecnologia modular e dados organizados.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-topline">
+            <span>ECOSENSE / DATA INTERFACE</span>
+            <span class="live-label"><i></i> VISUALIZAÇÃO DA PLATAFORMA</span>
+          </div>
+          <div class="visual-image-wrap">
+            <img src="../assets/dashboard-conceito.png" alt="Imagem conceitual do painel de monitoramento EcoSenseMonitor" fetchpriority="high">
+          </div>
+          <div class="visual-caption">
+            <div><span class="caption-kicker">CAMADA DE DADOS</span><strong>Do registro à interpretação.</strong></div>
+            <span class="caption-index">ESM — 01</span>
+          </div>
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>MONITORAMENTO ATMOSFÉRICO</span>
+        <span class="bottom-line"></span>
+        <span>SÃO LUÍS · MARANHÃO · BRASIL</span>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Componentes do projeto">
+      <div class="container signal-items">
+        <span><b>01</b> Sensores ambientais</span>
+        <span><b>02</b> Estações modulares</span>
+        <span><b>03</b> Telemetria</span>
+        <span><b>04</b> Análise histórica</span>
+      </div>
+    </section>
+
+    <section class="section proposal-section" id="proposta">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <div class="eyebrow">01 / A PROPOSTA</div>
+            <h2>Mais observação.<br><span class="muted-heading">Mais contexto para os dados.</span></h2>
+          </div>
+          <p class="intro-copy">O EcoSenseMonitor reúne recursos para acompanhar medições ambientais e organizar informações coletadas por estações modulares. A proposta é ampliar a observação local e tornar os registros mais acessíveis à consulta e à análise.</p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <span class="card-number">01</span>
+            <div class="principle-icon icon-sensor" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Instrumentação modular</h3>
+            <p>Estações baseadas em microcontroladores e sensores ambientais, com arquitetura que permite organizar diferentes componentes de aquisição.</p>
+            <span class="card-rule"></span>
+          </article>
+          <article class="principle-card">
+            <span class="card-number">02</span>
+            <div class="principle-icon icon-network" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <h3>Dados conectados</h3>
+            <p>Integração entre estação, serviço de coleta e armazenamento para reunir leituras e preservar sua referência temporal.</p>
+            <span class="card-rule"></span>
+          </article>
+          <article class="principle-card">
+            <span class="card-number">03</span>
+            <div class="principle-icon icon-chart" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <h3>Leitura contextual</h3>
+            <p>Mapas, filtros, séries históricas e análises ajudam a explorar os registros disponíveis sem separar os dados de seu contexto.</p>
+            <span class="card-rule"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section platform-section" id="plataforma">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <div class="eyebrow">02 / AMBIENTE DIGITAL</div>
+            <h2>Uma plataforma.<br><span class="muted-heading">Diferentes perspectivas.</span></h2>
+          </div>
+          <p class="section-side-copy">Explore as informações disponíveis em diferentes camadas: visão geral, localização geográfica e comportamento das variáveis ao longo do tempo.</p>
+        </div>
+
+        <div class="feature-list">
+          <article class="feature-card feature-wide">
+            <div class="feature-copy">
+              <span class="feature-index">01 — VISÃO GERAL</span>
+              <h3>Dashboard de monitoramento</h3>
+              <p>Uma visão organizada das estações e das medições disponíveis, reunindo informações importantes em um mesmo ambiente de consulta.</p>
+              <a href="../app/" class="feature-link">Acessar dashboard <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="feature-image">
+              <img src="../assets/dashboard-conceito.png" alt="Visual conceitual do dashboard de monitoramento" loading="lazy">
+            </div>
+          </article>
+
+          <article class="feature-card feature-reverse">
+            <div class="feature-copy">
+              <span class="feature-index">02 — CONTEXTO ESPACIAL</span>
+              <h3>Mapa das estações</h3>
+              <p>Visualização geográfica das estações cadastradas e dos pontos de observação com coordenadas disponíveis.</p>
+              <a href="../app/" class="feature-link">Consultar mapa <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="feature-image">
+              <img src="../assets/mapa-conceito.png" alt="Imagem conceitual do mapa de estações EcoSenseMonitor" loading="lazy">
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-copy">
+              <span class="feature-index">03 — CONTEXTO TEMPORAL</span>
+              <h3>Análises e histórico</h3>
+              <p>Consulte séries históricas, aplique filtros de período, observe estatísticas e exporte registros disponíveis para análises complementares.</p>
+              <a href="../app/" class="feature-link">Explorar análises <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="feature-image">
+              <img src="../assets/analises-conceito.png" alt="Imagem conceitual das ferramentas de análise de dados" loading="lazy">
+            </div>
+          </article>
+        </div>
+        <p class="image-disclaimer">Imagens de interface apresentadas para ilustrar os módulos da plataforma.</p>
+      </div>
+    </section>
+
+    <section class="section process-section" id="processo">
+      <div class="container">
+        <div class="eyebrow">03 / FLUXO DE INFORMAÇÃO</div>
+        <div class="process-heading">
+          <h2>Da medição<br>à compreensão.</h2>
+          <p>O percurso dos dados é organizado em etapas que conectam a observação em campo à consulta na plataforma.</p>
+        </div>
+        <div class="process-track">
+          <article class="process-step">
+            <span class="process-count">01</span>
+            <div class="process-symbol">⌁</div>
+            <h3>Capturar</h3>
+            <p>Sensores registram variáveis e parâmetros ambientais conforme a configuração da estação.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-count">02</span>
+            <div class="process-symbol">⌘</div>
+            <h3>Transmitir</h3>
+            <p>O sistema de aquisição encaminha as leituras ao serviço de coleta configurado.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-count">03</span>
+            <div class="process-symbol">▤</div>
+            <h3>Organizar</h3>
+            <p>Os registros são armazenados com referências que permitem consultar sua origem e seu período.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-count">04</span>
+            <div class="process-symbol">⌕</div>
+            <h3>Explorar</h3>
+            <p>A plataforma oferece recursos de visualização, filtros, mapas e análise dos dados disponíveis.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section metrics-section" id="indicadores">
+      <div class="container metrics-panel">
+        <div class="metrics-heading">
+          <div>
+            <div class="eyebrow">04 / TRANSPARÊNCIA OPERACIONAL</div>
+            <h2>Indicadores do<br><span class="muted-heading">ambiente de dados.</span></h2>
+          </div>
+          <p>Os números abaixo são preenchidos somente quando a API pública responde. Se os dados não estiverem disponíveis, o site informa a indisponibilidade em vez de apresentar valores demonstrativos.</p>
+        </div>
+        <div class="metrics-grid" aria-live="polite">
+          <div class="metric"><span>ESTAÇÕES CADASTRADAS</span><strong id="metric-stations">—</strong><small>Registro no sistema</small></div>
+          <div class="metric"><span>TRANSMISSÃO RECENTE</span><strong id="metric-online">—</strong><small>Conforme critério da API</small></div>
+          <div class="metric"><span>MEDIÇÕES DISPONÍVEIS</span><strong id="metric-readings">—</strong><small>Histórico agregado</small></div>
+          <div class="metric"><span>ATUALIZAÇÃO DA API</span><strong class="metric-date" id="metric-updated">—</strong><small>Horário de Fortaleza</small></div>
+        </div>
+        <div class="metrics-status" id="metrics-status" role="status">
+          <span class="status-indicator"></span>
+          Aguardando resposta da API pública de indicadores.
+        </div>
+      </div>
+    </section>
+
+    <section class="section governance-section">
+      <div class="container governance-layout">
+        <div>
+          <div class="eyebrow">05 / ACESSO E RESPONSABILIDADE</div>
+          <h2>Dados organizados.<br><span class="muted-heading">Acesso com critérios.</span></h2>
+        </div>
+        <div class="governance-copy">
+          <p>A plataforma utiliza autenticação e aprovação de usuários. As permissões são definidas por perfil e aplicadas também nas operações de dados, não apenas na apresentação dos menus.</p>
+          <p>As funções de consulta, gestão de estações e administração são separadas conforme as autorizações de cada conta.</p>
+          <a href="../app/" class="button button-outline">Entrar na plataforma <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="container closing-card">
+        <div class="closing-decoration" aria-hidden="true"></div>
+        <div class="eyebrow">ECOSENSEMONITOR / PRÓXIMO PASSO</div>
+        <h2>Observar melhor<br>começa com <span class="text-gradient">bons dados.</span></h2>
+        <p>Acesse o ambiente EcoSenseMonitor para consultar as estações, os registros e as ferramentas disponíveis de monitoramento.</p>
+        <a class="button button-primary" href="../app/">Acessar o EcoSenseMonitor <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#inicio">
+        <img src="../assets/logo.png" alt="" width="38" height="38">
+        <span>EcoSense<span class="brand-accent">Monitor</span></span>
+      </a>
+      <p>Tecnologia e pesquisa aplicada ao monitoramento atmosférico.</p>
+      <div class="footer-links">
+        <a href="../app/">Plataforma</a>
+        <a href="https://github.com/EcoSenseMonitor/ecosensemonitor.github.io" target="_blank" rel="noopener noreferrer">Repositório <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year"></span> EcoSenseMonitor</span>
+      <span>São Luís · Maranhão · Brasil</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="../app/config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
