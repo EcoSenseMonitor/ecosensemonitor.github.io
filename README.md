@@ -2,6 +2,7 @@
 
 - [Aplicativo com login](https://ecosensemonitor.github.io/)
 - [Site institucional](https://ecosensemonitor.github.io/institucional/)
+- [Nova versão do site institucional](https://ecosensemonitor.github.io/site/)
 - [Supabase](https://supabase.com/dashboard/project/wntqtnssnznqwpsuemja)
 
 ## Estado verificado em 23/11/2026
